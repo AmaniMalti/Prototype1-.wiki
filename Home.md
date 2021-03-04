@@ -1,9 +1,7 @@
 # Design Journal Prototype 1:
 
-The goal of my first prototype was to test the camera control and mouse control.
-The camera is placed through the Character controller eyes.
-Added gravity to see elements falling.
-Added speed of 15 when the player is moving.
+The goal of my first prototype was to test the camera control and mouse control.The camera is placed through the Character controller eyes.
+I Added gravity to see elements falling and I Added speed of 15 when the player is moving. For the feedback I got was people were confused about if it was there was any goal of the game. But I explained that it was just a test of the controls to navigate in the space. Also got feedback about the speed which they said was a bit slow but the mouse control was and everything was functional. 
 
 Questions:
 1- Is the speed too fast or slow?
